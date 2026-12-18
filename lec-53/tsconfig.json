@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "module": "es6",
+    "target": "esnext",
+    "types": [],
+    "declaration": true,
+    "strict": true,
+    "sourceMap": true
+  }
+}
